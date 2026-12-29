@@ -1,0 +1,8 @@
+{
+  "name": "cro-agent-skills",
+  "version": "1.0.0",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "scripts": { "test": "node --test" }
+}
