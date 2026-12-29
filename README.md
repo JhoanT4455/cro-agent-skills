@@ -15,6 +15,16 @@ Eight skills for AI agents that work on online stores. They are instructions in 
 | [easy-words](skills/easy-words/SKILL.md) | Makes text clear without changing facts |
 | [safe-agent](skills/safe-agent/SKILL.md) | Sets limits for an agent that talks to customers |
 
+## Also on Agensi
+
+Three more skills are free on Agensi, a marketplace for agent skills.
+
+| Skill | What it does |
+|---|---|
+| [Store Page Check](https://www.agensi.io/skills/store-page-check-go-or-no-go-before-launch) | Is the page ready for visitors? It answers GO, NO GO or NOT PROVEN, with proof and three fixes. |
+| [Ad Promise Check](https://www.agensi.io/skills/ad-promise-check-does-your-landing-page-keep-it) | Does the page keep what the ad says? It compares every price, code, date and claim. |
+| [Buyer Words](https://www.agensi.io/skills/buyer-words-customer-reviews-to-product-page-text) | Turns customer reviews into product page text. Every line points to real reviews. |
+
 ## Install
 
 Copy one folder from `skills/` to `.claude/skills/` in your project. Then ask in normal words: "Check this version before we start the test."
